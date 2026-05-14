@@ -1,0 +1,11 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" rx="40" fill="#FFFDF5"/>
+  <rect x="60" y="60" width="680" height="680" rx="36" fill="#BFDBFE"/>
+  <rect x="130" y="180" width="300" height="420" rx="24" fill="#FFFFFF" stroke="#1E293B" stroke-width="8"/>
+  <rect x="180" y="250" width="200" height="20" rx="10" fill="#334155"/>
+  <rect x="180" y="300" width="200" height="20" rx="10" fill="#334155"/>
+  <rect x="180" y="350" width="160" height="20" rx="10" fill="#334155"/>
+  <circle cx="560" cy="360" r="120" fill="#EB2F96"/>
+  <circle cx="560" cy="360" r="70" fill="#FFFDF5"/>
+  <text x="150" y="660" fill="#1E293B" font-size="44" font-family="Arial" font-weight="700">Desk Research</text>
+</svg>
